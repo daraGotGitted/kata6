@@ -8,6 +8,11 @@ public class DBWrapper {
         this.conn = DriverManager.getConnection(DB_PATH);
     }
 
+    private void clearTable() throws SQLException {
+        PreparedStatement s = conn.prepareStatement("DELETE FROM users");
+        s.executeUpdate();
+    }
+
     public void addUser(User user) throws SQLException {
         PreparedStatement s = conn.prepareStatement("INSERT INTO users(age, name) VALUES (?,?)");
         s.setInt(1, user.age());
