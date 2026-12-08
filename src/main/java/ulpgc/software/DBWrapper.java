@@ -31,6 +31,13 @@ public class DBWrapper {
         return null;
     }
 
+    public void updateUser(int id, String name) throws SQLException {
+        PreparedStatement s = conn.prepareStatement("UPDATE users SET name = ? WHERE id = ?");
+        s.setString(1, name);
+        s.setInt(2, id);
+        s.executeUpdate();
+    }
+
     public String getSummary() throws SQLException {
         String sql = "SELECT * FROM users";
         StringBuilder sb = new StringBuilder();
