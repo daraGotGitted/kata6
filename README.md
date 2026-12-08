@@ -46,3 +46,11 @@ Rep-2: Implementación de un método de actualización de usuario en la DB<br>
 Rep-3: Implementación de método privado de limpieza de tabla en DB<br>
 
 ## Evidencias de verificación o pruebas realizadas
+Resultado del programa
+```
+ID | Age | Name
+1 | yamal | 21
+2 | nabil | 25
+3 | yumin | 54
+4 | jaina | 28
+``` 
