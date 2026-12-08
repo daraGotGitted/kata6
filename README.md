@@ -3,6 +3,10 @@
 ## Objetivo de la entrega
 El objetivo de esta kata consiste en la creación de un wrapper SQL con el que manejar una tabla simple de una base de datos local.
 
+## Cómo compilar y ejecutar
+Ejecutar para src/db `sqlite3 kata6.db < schema.sql`
+Compilar y ejecutar desde entorno Idea Intellij.
+
 ## Dependencias y versión de JDK
 JDK Version 27
 
